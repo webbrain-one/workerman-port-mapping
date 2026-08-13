@@ -1,3 +1,5 @@
+
+
 # workerman-port-mapping
 
 #### 项目介绍
@@ -10,7 +12,7 @@
 #### 安装教程
 
 1. 搭建完整的php环境,把php加到环境变量中
-2. 1 (使用git安装)安装git,执行
+2. 安装git，执行
     git clone https://gitee.com/augushong/workerman-port-mapping.git
 3. 配置文件(workerman-port-mapping/config/config.json)
 4. 服务端启动
